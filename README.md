@@ -41,8 +41,8 @@
 **Microsoft & Azure**
 *   **Azure AI Engineer Associate** (AI-102)
 *   **Azure AI Fundamentals** (AI-900)
+*   **Azure Data Fundamentals** (DP-900)
 *   **Microsoft 365 Fundamentals** (MS-900)
-*   **Power Platform Fundamentals**
 
 **Coursera & Google**
 *   **Agile with Atlassian Jira** (Coursera)
